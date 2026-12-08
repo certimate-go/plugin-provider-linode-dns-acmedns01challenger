@@ -1,4 +1,8 @@
 {
   "plugin.linode-dns.name": "Linode",
-  "plugin.linode-dns.description": "通过 Linode 完成 ACME DNS-01 验证。"
+  "plugin.linode-dns.description": "通过 Linode 完成 ACME DNS-01 验证。",
+  "plugin.linode-dns.access.name": "Linode",
+  "plugin.linode-dns.access.accessToken.label": "Linode AccessToken",
+  "plugin.linode-dns.access.accessToken.placeholder": "请输入 Linode AccessToken",
+  "plugin.linode-dns.access.accessToken.tooltip": "这是什么？请参阅 <a href=\"https://techdocs.akamai.com/linode-api/reference/get-started\" target=\"_blank\">https://techdocs.akamai.com/linode-api/reference/get-started</a>"
 }
