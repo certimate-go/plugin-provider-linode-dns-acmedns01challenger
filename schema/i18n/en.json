@@ -1,4 +1,8 @@
 {
   "plugin.linode-dns.name": "Linode",
-  "plugin.linode-dns.description": "ACME DNS-01 via Linode."
+  "plugin.linode-dns.description": "ACME DNS-01 via Linode.",
+  "plugin.linode-dns.access.name": "Linode",
+  "plugin.linode-dns.access.accessToken.label": "Linode access token",
+  "plugin.linode-dns.access.accessToken.placeholder": "Please enter Linode access token",
+  "plugin.linode-dns.access.accessToken.tooltip": "For more information, see <a href=\"https://techdocs.akamai.com/linode-api/reference/get-started\" target=\"_blank\">https://techdocs.akamai.com/linode-api/reference/get-started</a>"
 }
